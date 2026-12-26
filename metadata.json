@@ -1,0 +1,8 @@
+{
+  "name": "Remix CV Studio Lab",
+  "description": "Bilingual German and English CV and cover letter studio with job URL matching, 60 document templates, ATS structure checks, Word export, and application tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
